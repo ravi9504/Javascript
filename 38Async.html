@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Chai aur pakode</title>
+</head>
+<body>
+   <h1>Chai aur pakode</h1>
+   <button id="stop">Stop</button>
+   <button id="start">Start</button>
+</body>
+<script>
+  /* const sayDate= function(str){
+      console.log(str, Date.now())
+   }
+   setInterval(sayDate,2000, "Hi")  
+   // parameter should be in double quotes
+   */
+  const start= document.querySelector("#start")
+  const stop=document.querySelector("#stop")
+  let intervalId
+  start.addEventListener('click',function(){
+   intervalId=setInterval(function(){
+      console.log("Ravi"+Date.now())
+   },1000)
+  })
+  stop.addEventListener('click',function(){
+   clearInterval(intervalId)
+   intervalId=null
+  })
+</script>
+</html>

@@ -1,0 +1,36 @@
+//  SetInterval  SetTimeOut     clearTimeout      clearInterval
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Asynchronous SetTimeOut SetInterval</title>
+</head>
+<body>
+   <h1 id="async">Asynchronous</h1>
+   <button id="stop">Stop</button>
+</body>
+<script>
+   setTimeout(function(){
+      console.log("Ravi")
+   })
+   const heading= document.querySelector("#async")
+   const button=document.querySelector('#stop')
+   const changetext=function(){
+         heading.innerHTML="setTimeout , setTimeinterval"
+   }
+   const changeme=setTimeout(changetext,2000)
+   button.addEventListener('click',function(){
+      clearTimeout(changeme)
+      console.log('Stopped')
+   })
+
+   //                theory
+/* setTimeout -->  it does a work one time only. this is not a function but in parameter function without name can be passed like setTimeout(function(){
+console.log('Ravi')},2000)  it can be passed in other way like const fun= function(){console.log('Ravi')}
+setTimeout(fun,2000)
+whereas clearinterval is used to stop the timeinterval */
+
+</script>
+</html>
